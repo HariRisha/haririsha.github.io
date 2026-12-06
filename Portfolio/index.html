@@ -1,122 +1,321 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Haris Kocan's Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Haris Kocan | Creative Technologist</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Navigation -->
     <header>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact"> Contact Me</a></li>
-            </ul>
-        </nav>
+      <nav class="container">
+        <a class="logo" href="#top"
+          >HK<span>.</span> <small>HARIS KOCAN</small></a
+        >
+        <div class="nav-links">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact ↗</a>
+        </div>
+      </nav>
     </header>
 
-    <!-- Photos section -->
-    <section id="home">
-        <h1>HARIS KOCAN</h1>
-        <p>
-            Interactive Media student, Website developer, Filmmaker and Photographer. Explore my work, starting with the photos I have taken</p>
-        <div class="photo-slider">
-            <img src="images/photo 1.jpg" alt="Photo 1" class="active">
-            <img src="images/photo 2.jpg" alt="Photo 2">
-            <img src="images/photo 3.JPG" alt="Photo 3">
-            <img src="images/photo 4.JPG" alt="Photo 4">
-            <img src="images/photo 5.JPG" alt="Photo 5">
+    <main id="top">
+      <!-- Landing section -->
+      <section class="container hero">
+        <div>
+          <p class="label"><span>●</span> ABU DHABI, UAE / NYUAD ’27</p>
+          <h1>I make things<br />that <span>interact.</span></h1>
+          <p class="intro">
+            I'm Haris, a creative technologist and interactive media designer
+            exploring the space between code, physical objects and human
+            experience.
+          </p>
+          <a class="button" href="#work">Explore my work ↘</a>
+          <a class="button outline" href="#about">More about me ↗</a>
+          <p class="label hero-note">CODE / DESIGN / MAKE</p>
         </div>
-    </section>
+      </section>
 
-    <!-- About me -->
-    <section id="about">
-        <h2>About Me</h2>
-        <div class="about-content">
-            <img id="haris" src="images/profile.png" alt="A photo of Haris">
-            <p>Hi, I'm Haris Kocan, a designer and storyteller passionate about turning ideas into impactful projects. From immersive videos to interactive websites, my work blends technical skills with artistic expression to engage and inspire. Explore my portfolio for a glimpse into my creative journey. Let’s create something extraordinary!</p>
+      <div class="strip">
+        CREATIVE CODING ✳ GAME DESIGN ✳ PHYSICAL COMPUTING ✳ DIGITAL FABRICATION
+        ✳ VISUAL STORYTELLING
+      </div>
+
+      <!-- Projects -->
+      <section class="container section" id="work">
+        <div class="section-heading">
+          <h2>Making ideas<br /><span>reality.</span></h2>
+          <p>A selection of things I've built, designed and explored.</p>
         </div>
-    </section>
-
-    <section id="projects">
-        <h2>Websites I have created</h2>
         <div class="project-grid">
-            <!-- Websites -->
-            <a href="https://haririsha.github.io/Test/index.html" target="_blank" class="project">
-                <img src="images/Lost in the arts center.png" alt="Screenshot 1">
-                <p>Lost in the arts center</p>
-            </a>
-            <a href="https://haririsha.github.io/Comic/index.html" target="_blank" class="project">
-                <img src="images/Murder on the menu.png" alt="Screenshot 2">
-                <p>Murder on the menu</p>
-            </a>
-            <a href="https://haririsha.github.io/VideoProject/index.html" target="_blank" class="project">
-                <img src="images/Video project.png" alt="Screenshot 3">
-                <p>How to pretend to be a responsible student</p>
-            </a>
-            <a href="https://aleks4ndrr.github.io/sound-project/index.html" target="_blank" class="project">
-                <img src="images/A call from the future.png" alt="Screenshot 4">
-                <p>A call from the future</p>
-            </a>
-            <a href="https://haririsha.github.io/empathy lab/index.html" target="_blank" class="project">
-                <img src="images/Empathy lab.png" alt="Screenshot 5">
-                <p>Empathy Lab</p>
-            </a>
-        </div>
-    
-        <!-- Videos -->
-        <h3>Video Projects I have worked on</h3>
-        <div class="video-grid">
-            <div class="video-item">
-                <div class="video-wrapper">
-                    <iframe src="https://www.youtube.com/embed/8gybR6GaPqs?si=MVterrJVzVwEwwI2" 
-                            title="The Forgotten Duchess of the Adriatic" frameborder="0" allow="accelerometer; autoplay; clipboard-write; 
-                            encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-                    </iframe>
-                </div>
-                <p>The Forgotten Duchess of the Adriatic</p>
+          <!-- Project 1: HandOlympics -->
+          <article class="project">
+            <div class="project-image">
+              <img src="./images/HandOlympics.png" alt="HandOlympics" />
             </div>
-            <div class="video-item">
-                <div class="video-wrapper">
-                    <iframe src="https://www.youtube.com/embed/Ou21VwcOm3M?si=4bS4NH-ClCW9p2zs" 
-                            title="YouTube video 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; 
-                            encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-                    </iframe>
-                </div>
-                <p>School Promotional Video</p>
+            <div class="project-info">
+              <p class="label">
+                Computer vision / Game design · In development
+              </p>
+              <h3>HandOlympics</h3>
+              <p>
+                A two-player sports game controlled entirely through hand
+                tracking. Your fingers become the limbs of physics-based stick
+                figures.
+              </p>
+              <p class="tags">p5.js · ml5.js · Matter.js · Computer vision</p>
+              <details>
+                <summary>Explore project</summary>
+                <h4>The idea</h4>
+                <p>
+                  I wanted to explore what a game could feel like if the
+                  player’s body replaced the traditional controller.
+                  HandOlympics turns finger movements into the movements of a
+                  virtual character.
+                </p>
+                <h4>The process</h4>
+                <ul>
+                  <li>
+                    Built a real-time two-player interaction using hand tracking
+                    and physics simulation.
+                  </li>
+                  <li>
+                    Mapped individual finger positions to character limbs and
+                    developed different game modes.
+                  </li>
+                  <li>
+                    Worked on collision detection, scoring, multiplayer hand
+                    assignment and local/offline deployment.
+                  </li>
+                </ul>
+                <h4>Where it led</h4>
+                <p>
+                  A playable prototype that uses the body as an interface,
+                  combining technical problem-solving with playful and sometimes
+                  unpredictable interactions.
+                </p>
+              </details>
             </div>
-            <div class="video-item">
-                <div class="video-wrapper">
-                    <iframe src="https://www.youtube.com/embed/kkbCPQSto_g?si=zsLPfJEBi-2VhGjF" 
-                            title="YouTube video 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; 
-                            encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-                    </iframe>
-                </div>
-                <p>Hometown promotional video</p>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Contact me  -->
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>I'd love to hear from you! Whether it's about a project, collaboration, or just a hello, feel free to reach out.</p>
-        <form id="contact-form">
-            <input type="text" name="name" placeholder="Your Name" required>
-            <input type="email" name="email" placeholder="Your Email" required>
-            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
-            <button type="submit">Send Message</button>
-        </form>
-    </section>
-    
+          </article>
 
-    <footer>
-        <p>&copy; 2024 Haris Kocan</p>
+          <!-- Project 2: Capstone -->
+          <article class="project">
+            <div class="project-image">
+              <img src="./images/Capstone.png" alt="Capstone project" />
+            </div>
+            <div class="project-info">
+              <p class="label">
+                Interactive installation / Capstone · In development
+              </p>
+              <h3>Escapism</h3>
+              <p>
+                A collaborative capstone exploring the tension between the
+                comfort of technological escapism and the feeling of
+                confinement.
+              </p>
+              <p class="tags">
+                Arduino · Sensors · Mechanical design · Interactive installation
+              </p>
+              <details>
+                <summary>Explore project</summary>
+                <h4>The idea</h4>
+                <p>
+                  Exploring the concept of escapism in a digital age, where
+                  people often turn to technology for comfort and relief from
+                  the challenges of everyday life.
+                </p>
+                <h4>The process</h4>
+                <ul>
+                  <li>
+                    Developed multiple prototypes to test different approaches
+                    to the concept.
+                  </li>
+                  <li>
+                    Exploring a wearable-like structure on a stand, with moving
+                    arm forms, sensors and projected visuals.
+                  </li>
+                  <li>
+                    Currently prototyping the mechanisms, sensor interaction and
+                    visual response as a team.
+                  </li>
+                </ul>
+                <h4>Where it led</h4>
+                <p>Work in progress.</p>
+              </details>
+            </div>
+          </article>
+
+          <!-- Project 3: Light-seeking plant robot -->
+          <article class="project">
+            <div class="project-image">
+              <img
+                src="./images/LightSeekingRobot.png"
+                alt="Light-seeking plant robot"
+              />
+            </div>
+            <div class="project-info">
+              <p class="label">Autonomous robotics · 2025</p>
+              <h3>Light-seeking plant robot</h3>
+              <p>
+                An autonomous robot that carries a plant toward suitable
+                lighting while navigating around obstacles.
+              </p>
+              <p class="tags">Arduino · C/C++ · Sensors · 3D printing</p>
+              <details>
+                <summary>Explore project</summary>
+                <h4>The idea</h4>
+                <p>
+                  Plants need light, but what if a plant holder could actively
+                  search for it rather than rely on someone moving it?
+                </p>
+                <h4>The process</h4>
+                <ul>
+                  <li>
+                    Integrated light sensing and ultrasonic obstacle detection
+                    with motor control.
+                  </li>
+                  <li>Programmed autonomous navigation and path correction.</li>
+                  <li>
+                    Designed a custom enclosure and plant holder with modular
+                    access for hardware development.
+                  </li>
+                </ul>
+                <h4>Where it led</h4>
+                <p>
+                  A mobile prototype that combines everyday objects, sensing and
+                  autonomous movement.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <!-- Project 4: StickmenHolders -->
+          <article class="project">
+            <div class="project-image">
+              <img
+                src="./images/StickmenHolders.png"
+                alt="Modular connector system"
+              />
+            </div>
+            <div class="project-info">
+              <p class="label">CAD / Rapid prototyping · 2025</p>
+              <h3>Modular connector system</h3>
+              <p>
+                A modular family of 3D-printed stick-figure connectors that hold
+                cardboard panels and connect to one another.
+              </p>
+              <p class="tags">Fusion 360 · Illustrator · CAD · 3D printing</p>
+              <details>
+                <summary>Explore project</summary>
+                <h4>The idea</h4>
+                <p>
+                  The project asked how small, repeatable components could
+                  enable different structures using simple cardboard panels.
+                </p>
+                <h4>The process</h4>
+                <ul>
+                  <li>
+                    Translated two-dimensional Illustrator profiles into
+                    printable three-dimensional components.
+                  </li>
+                  <li>
+                    Designed multiple connector mechanisms and configurations in
+                    Fusion 360.
+                  </li>
+                  <li>
+                    Used additive manufacturing to create physical prototypes
+                    for assembly and iteration.
+                  </li>
+                </ul>
+                <h4>Where it led</h4>
+                <p>
+                  A modular system that brings playful character design together
+                  with functional fabrication.
+                </p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- About and skills -->
+      <section class="about section" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-photo">
+              <img src="./images/Portrait.png" alt="Portrait of Haris Kocan" />
+            </div>
+            <div>
+              <h2>Curious by nature.<br /><span>A maker by choice.</span></h2>
+              <p>
+                I'm originally from Montenegro and currently studying
+                Interactive Media at New York University Abu Dhabi, graduating
+                in May 2027. My interests sit somewhere between engineering, art
+                and storytelling, and I enjoy working on projects that let me
+                explore more than one of these at a time.
+              </p>
+              <p>
+                I like making things that invite people to participate rather
+                than just observe. Sometimes that means a computer vision game,
+                sometimes a robot or a fabricated object, and sometimes a story
+                told through film. My process usually starts with a question,
+                followed by a lot of experimenting, testing and figuring things
+                out along the way.
+              </p>
+              <p>
+                Beyond building, I'm interested in how technology shapes our
+                everyday lives and how design can make people rethink their
+                relationship with it.
+              </p>
+              <p class="label">NYU ABU DHABI ’27 / STUDY AWAY: NEW YORK</p>
+            </div>
+          </div>
+          <div class="skills">
+            <div>
+              <p class="label">CODE</p>
+              <h3>Development</h3>
+              <p>
+                JavaScript · C/C++ · Python · HTML/CSS · p5.js · ml5.js ·
+                Matter.js · Node.js
+              </p>
+            </div>
+            <div>
+              <p class="label">MAKE</p>
+              <h3>Design &amp; fabrication</h3>
+              <p>
+                Arduino · Fusion 360 · SolidWorks · Blender · Illustrator · 3D
+                printing · Laser cutting · Soldering
+              </p>
+            </div>
+            <div>
+              <p class="label">CONNECT</p>
+              <h3>Media &amp; research</h3>
+              <p>
+                Premiere Pro · Photography · Video production · Systems thinking
+                · Stakeholder research · Project management
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="contact section" id="contact">
+        <div class="container">
+          <h2>Let's make<br />something.</h2>
+          <p>
+            I'm interested in opportunities in creative technology, interactive
+            experiences, games and design.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="container">
+      <p>© 2026 Haris Kocan</p>
+      <a href="#top">Back to top ↑</a>
     </footer>
-
-    <script src="script.js"></script>
-</body>
+  </body>
 </html>
