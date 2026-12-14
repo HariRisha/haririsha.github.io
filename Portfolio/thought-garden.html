@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thought Garden | Haris Kocan</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="container">
+        <a class="logo" href="index.html"
+          >HK<span>.</span> <small>HARIS KOCAN</small></a
+        >
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="work.html" aria-current="page">Work</a>
+          <a href="about.html">About</a>
+          <a href="capstone.html">Capstone</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <section class="section page-intro">
+        <a class="text-link" href="work.html">All projects</a>
+        <h1>Thought Garden<span>.</span></h1>
+        <p class="intro">
+          A website that allows users to create and share their own digital
+          gardens, where they can cultivate and nurture their ideas, thoughts,
+          and inspirations.
+        </p>
+        <p class="tags">JavaScript · Node.js · Express · EJS · NeDB</p>
+      </section>
+      <div class="case-image">
+        <div class="project-image">
+          <img src="images/ThoughtGarden.png" alt="Thought garden" />
+        </div>
+      </div>
+      <div class="case-layout section">
+        <div>
+          <h2>From idea<br />to reality.</h2>
+        </div>
+        <div class="prose">
+          <h3>The idea</h3>
+          <p>
+            In the world where all of the social media is filled with rude and
+            disturbing comments filled with negativity I want to make a platform
+            that is opposite to that. My website, “Thought Garden” will be a
+            platform on which users can make a beautiful garden out of their
+            thoughts or questions and the garden only grows with the interaction
+            of other users. I want every user to have a garden of their own
+            where they can place their thought flowers anywhere they want and
+            make it as pretty as they want. Every flower is a memory, or a
+            thought or even a question. The visitors of the garden can then go
+            through the flowers, read what you wrote and are then able to
+            “water” the flower. Watering the flower is my take on liking posts
+            on social media, but it has a interesting twist to it. Instead of
+            just being able to like, or in this case water, someone’s plant you
+            have to also leave a comment of a thought under it. When enough
+            people do this the flower will start to grow and the garden will
+            look prettier. The idea is that every user can access your garden
+            and when they see the biggest flower or the biggest tree they can
+            see what is the point or question that everyone is interacting with
+            and they can also contribute to the growth of this plant.
+          </p>
+          <h3>How I built it</h3>
+          <p>
+            I was both excited and scared to start working with authentication
+            as this is something that I have never done but I know is a crucial
+            part of any website or social media app. But this turned out to be
+            one of the most straight-forward and fun and very useful parts of
+            the whole website-building experience. It proved to be really useful
+            when dealing with the owners and viewers of the website as I could
+            at all times know which user is logged in and check if they are the
+            owner of the garden they are visiting without having to give a lot
+            of cookies. Even thought this part of the project turned out to be
+            easier than expected I still faced some issues that unfortunately
+            took more than I want to admit to fix. First major issue I stumbled
+            upon was an error I would randomly get from time to time: Alongside
+            getting this error and the website crashing it would also create
+            another database txt file with a ~ next to it. This was really scary
+            as I had no idea what I had done to cause this error and therefor
+            had no idea how to fix it. Although I couldn’t find a perfect
+            explanation for this the closest I came to finding the answer was
+            reading through old forums on google where I learned that you are of
+            course not allowed to rename files while they were being used but
+            for some weird reason windows or vscode decided to add a new file
+            with the same name and a ~ at the end of it. This would confuse
+            vscode and would therefor crash my website. The fix was, as I
+            discovered quite simple by just deleting those files that had a ~ at
+            the end of them the project would work as intended. After fixing
+            that issue I was able to continue working on the website and was
+            slowly adding more and more features: But it wouldn’t be a good
+            project if everything went smoothly would it? I was hit with another
+            weird error when trying to implement the client-side JavaScript: My
+            script would not load and I had no idea what was happening. I
+            thought I put everything correctly and for some reason the website
+            was trying to read my js file as an html. THIS TOOK ME AN HOUR TO
+            FIGURE OUT. I tried everything, deleting code, adding new code,
+            deleting partials, adding another js file, removing everything from
+            the screen except for some small features but again and again the
+            same issue kept coming up. This is what I had in the code to load
+            the js file. Now this maybe looks obvious to everyone reading but
+            this is the last place I checked for the issue. It was only when I
+            compared my previous websites I had done with this code that I
+            realized one crucial component that was missing, a ‘/’. THIS ONE
+            SYMBOL TOOK AN HOUR OF MY TIME AND MADE ME LOOSE MY MIND. Did it
+            start working. And I was MAD, this took way to long to debug but I
+            was happy it was over and could continue with other features. While
+            testing the functions of the website I discovered a bug. The user
+            could plant anywhere on the screen, and you might say well isn’t
+            this the point? Well yes, but no. Even though I do want the user to
+            plant on the whole screen I also want to include a navigation bar
+            for the user to easily navigate the website. But if the navigation
+            was on top of everything what would happen with plants planted
+            under? Well they would simply be cut and this was unacceptable. So I
+            decided to add a sky which both fits the theme and will prevent
+            planting too close to the navigation bar. But to make sure it is not
+            clickable I found this cool code that prevents “bubbling” of
+            clickable elements on the screen. Beacuse the div is on top of the
+            garden which is clickable and since they are both clickable we need
+            to tell the code to ignore one and register the other. This is
+            simply done with stopPropagation. So clicking the div would simply
+            do nothing. After all these issues the rest of the project went
+            quite smoothly and I am really proud of how it turned out in the
+            end.
+          </p>
+          <h3>What I learned</h3>
+          <p>
+            This was a big project, but one I am proud of. I think it turned out
+            really good and can’t wait to see what kind of posts my friends
+            share and what different kinds of gardens I will get a chance to
+            see! Although with some challenges, working on this project was lots
+            of fun and I am really proud of all the things I have learned both
+            in class and while working on this project!
+          </p>
+          <a class="text-link" href="work.html">← Back to work</a>
+        </div>
+      </div>
+    </main>
+    <footer class="container">
+      <p>© 2026 Haris Kocan</p>
+      <a href="contact.html">Get in touch</a>
+    </footer>
+  </body>
+</html>

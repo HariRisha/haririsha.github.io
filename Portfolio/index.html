@@ -3,319 +3,106 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Haris Kocan | Creative Technologist</title>
+    <title>Creative Technologist | Haris Kocan</title>
     <link rel="stylesheet" href="styles.css" />
-    <!-- <script src="script.js" defer></script> -->
   </head>
   <body>
-    <!-- Navigation -->
     <header>
       <nav class="container">
-        <a class="logo" href="#top"
+        <a class="logo" href="index.html"
           >HK<span>.</span> <small>HARIS KOCAN</small></a
         >
         <div class="nav-links">
-          <a href="#work">Work</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact ↗</a>
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="work.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="capstone.html">Capstone</a>
+          <a href="contact.html">Contact</a>
         </div>
       </nav>
     </header>
-
-    <main id="top">
-      <!-- Landing section -->
-      <section class="container hero">
-        <div>
-          <p class="label"><span>●</span> ABU DHABI, UAE / NYUAD ’27</p>
-          <h1>I make things<br />that <span>interact.</span></h1>
-          <p class="intro">
-            I'm Haris, a creative technologist and interactive media designer
-            exploring the space between code, physical objects and human
-            experience.
-          </p>
-          <a class="button" href="#work">Explore my work ↘</a>
-          <a class="button outline" href="#about">More about me ↗</a>
-          <p class="label hero-note">CODE / DESIGN / MAKE</p>
-        </div>
+    <main class="container">
+      <section class="hero">
+        <h1>I make things<br />that <span>interact.</span></h1>
+        <p class="intro">
+          I'm Haris, a creative technologist and interactive media designer
+          exploring the space between code, physical objects and human
+          experience.
+        </p>
+        <a class="button" href="work.html">Explore my work </a>
+        <a class="button outline" href="about.html">More about me</a>
       </section>
-
-      <div class="strip">
-        CREATIVE CODING ✳ GAME DESIGN ✳ PHYSICAL COMPUTING ✳ DIGITAL FABRICATION
-        ✳ VISUAL STORYTELLING
-      </div>
-
-      <!-- Projects -->
-      <section class="container section" id="work">
+      <section class="section">
         <div class="section-heading">
-          <h2>Making ideas<br /><span>reality.</span></h2>
-          <p>A selection of things I've built, designed and explored.</p>
+          <a href="work.html" class="text-link">View all projects </a>
         </div>
-        <div class="project-grid">
-          <!-- Project 1: HandOlympics -->
-          <article class="project">
+        <div class="project-grid featured-grid">
+          <a class="project" href="handolympics.html">
             <div class="project-image">
-              <img src="./images/HandOlympics.png" alt="HandOlympics" />
+              <img src="images/HandOlympics.png" alt="HandOlympics" />
             </div>
             <div class="project-info">
-              <p class="label">
-                Computer vision / Game design · In development
-              </p>
+              <p class="label">Game development · Computer vision</p>
               <h3>HandOlympics</h3>
               <p>
-                A two-player sports game controlled entirely through hand
-                tracking. Your fingers become the limbs of physics-based stick
-                figures.
+                A two-player sports game where your fingers control the limbs of
+                physics-based stick figures.
               </p>
-              <p class="tags">p5.js · ml5.js · Matter.js · Computer vision</p>
-              <details>
-                <summary>Explore project</summary>
-                <h4>The idea</h4>
-                <p>
-                  I wanted to explore what a game could feel like if the
-                  player’s body replaced the traditional controller.
-                  HandOlympics turns finger movements into the movements of a
-                  virtual character.
-                </p>
-                <h4>The process</h4>
-                <ul>
-                  <li>
-                    Built a real-time two-player interaction using hand tracking
-                    and physics simulation.
-                  </li>
-                  <li>
-                    Mapped individual finger positions to character limbs and
-                    developed different game modes.
-                  </li>
-                  <li>
-                    Worked on collision detection, scoring, multiplayer hand
-                    assignment and local/offline deployment.
-                  </li>
-                </ul>
-                <h4>Where it led</h4>
-                <p>
-                  A playable prototype that uses the body as an interface,
-                  combining technical problem-solving with playful and sometimes
-                  unpredictable interactions.
-                </p>
-              </details>
+              <p class="tags">p5.js · ml5.js · Matter.js</p>
             </div>
-          </article>
-
-          <!-- Project 2: Capstone -->
-          <article class="project">
+          </a>
+          <a class="project" href="capstone.html">
             <div class="project-image">
-              <img src="./images/Capstone.png" alt="Capstone project" />
+              <img src="images/Capstone.png" alt="Escapism" />
             </div>
             <div class="project-info">
-              <p class="label">
-                Interactive installation / Capstone · In development
-              </p>
-              <h3>Escapism</h3>
+              <p class="label">Interactive installation · Group capstone</p>
+              <h3>Terms and Conditions</h3>
               <p>
-                A collaborative capstone exploring the tension between the
-                comfort of technological escapism and the feeling of
-                confinement.
+                An immersive installation exploring why we turn to technology
+                for comfort and what it means to be embraced by it.
               </p>
               <p class="tags">
-                Arduino · Sensors · Mechanical design · Interactive installation
+                Arduino · Sensors · Mechanical design · Projection
               </p>
-              <details>
-                <summary>Explore project</summary>
-                <h4>The idea</h4>
-                <p>
-                  Exploring the concept of escapism in a digital age, where
-                  people often turn to technology for comfort and relief from
-                  the challenges of everyday life.
-                </p>
-                <h4>The process</h4>
-                <ul>
-                  <li>
-                    Developed multiple prototypes to test different approaches
-                    to the concept.
-                  </li>
-                  <li>
-                    Exploring a wearable-like structure on a stand, with moving
-                    arm forms, sensors and projected visuals.
-                  </li>
-                  <li>
-                    Currently prototyping the mechanisms, sensor interaction and
-                    visual response as a team.
-                  </li>
-                </ul>
-                <h4>Where it led</h4>
-                <p>Work in progress.</p>
-              </details>
             </div>
-          </article>
-
-          <!-- Project 3: Light-seeking plant robot -->
-          <article class="project">
+          </a>
+          <a class="project" href="plant-robot.html">
             <div class="project-image">
               <img
-                src="./images/LightSeekingRobot.png"
+                src="images/LightSeekingRobot.png"
                 alt="Light-seeking plant robot"
               />
             </div>
             <div class="project-info">
-              <p class="label">Autonomous robotics · 2025</p>
+              <p class="label">Robotics · Physical computing</p>
               <h3>Light-seeking plant robot</h3>
               <p>
-                An autonomous robot that carries a plant toward suitable
-                lighting while navigating around obstacles.
+                An autonomous robot that moves a plant toward suitable light
+                while avoiding obstacles.
               </p>
-              <p class="tags">Arduino · C/C++ · Sensors · 3D printing</p>
-              <details>
-                <summary>Explore project</summary>
-                <h4>The idea</h4>
-                <p>
-                  Plants need light, but what if a plant holder could actively
-                  search for it rather than rely on someone moving it?
-                </p>
-                <h4>The process</h4>
-                <ul>
-                  <li>
-                    Integrated light sensing and ultrasonic obstacle detection
-                    with motor control.
-                  </li>
-                  <li>Programmed autonomous navigation and path correction.</li>
-                  <li>
-                    Designed a custom enclosure and plant holder with modular
-                    access for hardware development.
-                  </li>
-                </ul>
-                <h4>Where it led</h4>
-                <p>
-                  A mobile prototype that combines everyday objects, sensing and
-                  autonomous movement.
-                </p>
-              </details>
-            </div>
-          </article>
-
-          <!-- Project 4: StickmenHolders -->
-          <article class="project">
-            <div class="project-image">
-              <img
-                src="./images/StickmenHolders.png"
-                alt="Modular connector system"
-              />
-            </div>
-            <div class="project-info">
-              <p class="label">CAD / Rapid prototyping · 2025</p>
-              <h3>Modular connector system</h3>
-              <p>
-                A modular family of 3D-printed stick-figure connectors that hold
-                cardboard panels and connect to one another.
+              <p class="tags">
+                Arduino · C/C++ · Sensors · Blender · 3D printing
               </p>
-              <p class="tags">Fusion 360 · Illustrator · CAD · 3D printing</p>
-              <details>
-                <summary>Explore project</summary>
-                <h4>The idea</h4>
-                <p>
-                  The project asked how small, repeatable components could
-                  enable different structures using simple cardboard panels.
-                </p>
-                <h4>The process</h4>
-                <ul>
-                  <li>
-                    Translated two-dimensional Illustrator profiles into
-                    printable three-dimensional components.
-                  </li>
-                  <li>
-                    Designed multiple connector mechanisms and configurations in
-                    Fusion 360.
-                  </li>
-                  <li>
-                    Used additive manufacturing to create physical prototypes
-                    for assembly and iteration.
-                  </li>
-                </ul>
-                <h4>Where it led</h4>
-                <p>
-                  A modular system that brings playful character design together
-                  with functional fabrication.
-                </p>
-              </details>
             </div>
-          </article>
+          </a>
         </div>
       </section>
-
-      <!-- About and skills -->
-      <section class="about section" id="about">
-        <div class="container">
-          <div class="about-grid">
-            <div class="about-photo">
-              <img src="./images/Portrait.png" alt="Portrait of Haris Kocan" />
-            </div>
-            <div>
-              <h2>Curious by nature.<br /><span>A maker by choice.</span></h2>
-              <p>
-                I'm originally from Montenegro and currently studying
-                Interactive Media at New York University Abu Dhabi, graduating
-                in May 2027. My interests sit somewhere between engineering, art
-                and storytelling, and I enjoy working on projects that let me
-                explore more than one of these at a time.
-              </p>
-              <p>
-                I like making things that invite people to participate rather
-                than just observe. Sometimes that means a computer vision game,
-                sometimes a robot or a fabricated object, and sometimes a story
-                told through film. My process usually starts with a question,
-                followed by a lot of experimenting, testing and figuring things
-                out along the way.
-              </p>
-              <p>
-                Beyond building, I'm interested in how technology shapes our
-                everyday lives and how design can make people rethink their
-                relationship with it.
-              </p>
-              <p class="label">NYU ABU DHABI ’27 / STUDY AWAY: NEW YORK</p>
-            </div>
-          </div>
-          <div class="skills">
-            <div>
-              <p class="label">CODE</p>
-              <h3>Development</h3>
-              <p>
-                JavaScript · C/C++ · Python · HTML/CSS · p5.js · ml5.js ·
-                Matter.js · Node.js
-              </p>
-            </div>
-            <div>
-              <p class="label">MAKE</p>
-              <h3>Design &amp; fabrication</h3>
-              <p>
-                Arduino · Fusion 360 · SolidWorks · Blender · Illustrator · 3D
-                printing · Laser cutting · Soldering
-              </p>
-            </div>
-            <div>
-              <p class="label">CONNECT</p>
-              <h3>Media &amp; research</h3>
-              <p>
-                Premiere Pro · Photography · Video production · Systems thinking
-                · Stakeholder research · Project management
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Contact -->
-      <section class="contact section" id="contact">
-        <div class="container">
-          <h2>Let's make<br />something.</h2>
+      <section class="section callout">
+        <p class="wip-badge">WORK IN PROGRESS</p>
+        <div>
+          <h2>Our relationship<br />with technology.</h2>
           <p>
-            I'm interested in opportunities in creative technology, interactive
-            experiences, games and design.
+            My capstone and research explore the way technology shapes our
+            expectations, experiences and everyday lives.
           </p>
         </div>
+        <div><a class="button" href="capstone.html">Capstone </a></div>
       </section>
     </main>
     <footer class="container">
       <p>© 2026 Haris Kocan</p>
-      <a href="#top">Back to top ↑</a>
+      <a href="contact.html">Get in touch </a>
     </footer>
   </body>
 </html>

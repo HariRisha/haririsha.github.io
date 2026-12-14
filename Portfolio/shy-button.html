@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shy Button | Haris Kocan</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="container">
+        <a class="logo" href="index.html"
+          >HK<span>.</span> <small>HARIS KOCAN</small></a
+        >
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="work.html" aria-current="page">Work</a>
+          <a href="about.html">About</a>
+          <a href="capstone.html">Capstone</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <section class="section page-intro">
+        <a class="text-link" href="work.html">All projects</a>
+        <h1>Shy Button<span>.</span></h1>
+        <p class="intro">
+          A playful button that moves away when you try to click it.
+        </p>
+        <p class="tags">Arduino · Distance Sensing · Motors</p>
+      </section>
+      <div class="case-image">
+        <div class="project-image">
+          <img
+            src="images/ShyButton.png"
+            alt="Shy button"
+            onerror="this.style.display = 'none'"
+          />
+        </div>
+      </div>
+      <div class="case-layout section">
+        <div>
+          <h2>From idea<br />to reality.</h2>
+        </div>
+        <div class="prose">
+          <h3>The idea</h3>
+          <p>
+            I was thinking about all of the interactions with objects we have
+            during the day and how I could make them more interesting and
+            suddenly it clicked. What if I could make an interaction that we
+            don’t think about and just do it, like literally turning on a light
+            switch and make it into a fun or maybe annoying playful interaction.
+            I thought what if I could give the light switch a personality.
+          </p>
+          <h3>How I built it</h3>
+          <p>
+            The beginning of the project was like the beginning of any other… It
+            starts with a sketch. This is the initial sketch of the idea, you
+            might look at it and realize it looks very different from the final
+            idea. Initially I was maybe too ambitious and wanted to add
+            different sensors and functionalities to the switch, but after
+            talking with the professor and also realizing that the time of
+            flight distance sensor is better than the ultrasonic sensor I
+            decided to change the design and so we have this. The main idea of
+            this project was to take something that we do every day without much
+            thought, like turning on a light switch and make it more playful or
+            in this case even annoying. As you will see later in the
+            demonstration of the project, there are 2 motor arms and a time of
+            flight distance sensor to the switch. When the distance sensor
+            detects someone's hand approaching it will make the dc and the servo
+            motor spin, thus making it seem like the light switch doesn't want
+            to be turned off and is trying to move your hand away. I believe
+            this gives the switch personality, but also makes the boring task of
+            turning on the lights a bit more fun and annoying. When it comes to
+            assembling, I first started by testing out all of the motors and the
+            sensor separately to see what works and what doesn’t and also to
+            refresh my memory on working with motors as well as to learn how to
+            work with the time of flight distance sensor. After making sure
+            everything works I was ready for the next steps. First I had to get
+            a piece of white acrylic as I wanted to make the switch look like it
+            is on the wall. On the photos you can see that it’s brown, but
+            that's the protective film which I left on while working on it so
+            the front side doesn’t get damaged. I also went to the store and
+            bought a light switch that I could modify. The next step was getting
+            the laser-cutting file ready. This included getting measurements and
+            testing on some piece of cardboard that I found around the shop.
+            After all of that was done, I could begin the assembly process. The
+            biggest challenge right now was to figure out how I could put the
+            motors on the back and make sure they stay put even after shaking,
+            but also making sure I can take them apart after the project is
+            done. I decided to use hot glue, as it is easy to apply, dries
+            quickly and is easy to remove later. But I also didn’t want to break
+            the motors or make them have hot glue residue forever so I put some
+            masking tape on them to protect them, it should be pretty easy to
+            remove it later. Now let’s talk about the circuit. As I mentioned
+            before there are 2 motors in this circuit, a DC motor and a Servo
+            motor, there is a time of flight distance sensor and there is a
+            motor driver. The circuit looks like this: I had to use an external
+            power supply for this circuit. I would have preferred to have used a
+            battery pack like I have with my previous projects, but instead I
+            had to use a power supply that goes directly to an outlet. I decided
+            to go with a 5V supply, unfortunately the only 5V supply the shop
+            had was 0.5A so the dc motor doesn’t spin very fast and there was a
+            possibility that the Arduino would restart or some motor wouldn’t
+            work, but luckily none of that happened so I decided to stick with a
+            5V 0.5A supply for the sensor and motors and for the Arduino, I just
+            plugged it directly into the computer.
+          </p>
+          <h3>What I learned</h3>
+          <p>
+            Working on this project was a very fun experience. I really enjoyed
+            playing with the sensor and working with the motors again. The most
+            enjoyable part was when everything was done, seeing it working and
+            playing with it. The most challenging part was probably cutting the
+            propper holes for all the components and screwing them together as
+            well as making sure the motors and the hands won’t fall apart when
+            the switch is up and running.
+          </p>
+          <a class="text-link" href="work.html">← Back to work</a>
+        </div>
+      </div>
+    </main>
+    <footer class="container">
+      <p>© 2026 Haris Kocan</p>
+      <a href="contact.html">Get in touch</a>
+    </footer>
+  </body>
+</html>
